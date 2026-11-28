@@ -46,6 +46,7 @@ permalink: /book
             <li>Selective inference</li>
             <li>Prediction-powered and active statistical inference</li>
             <li>Applications and research frontiers</li>
+            <li>Appendix: Further proofs for FDR procedures</li>
             <li>Appendix: Advanced safe and sequential inference</li>
             <li>Appendix: Advanced conformal theory</li>
             <li>Appendix: Details for decorrelated-score inference</li>
