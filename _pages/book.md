@@ -67,7 +67,7 @@ permalink: /book
             The book will continue to be revised, and later versions will be posted here.
           </p>
           <p>
-            The book grew out of notes for <a href="/teaching">STAT 689</a> and will be used for the course next semester.
+            The book grew out of notes for <a href="/teaching">STAT 689</a>.
           </p>
           <p style="color: #5e6673; font-size: 0.95rem;">
             Suggested citation: Zhang, X. (2026). <em>Multiplicity, Selection, and Modern Statistical Inference</em>. Version 1, December 2026.
