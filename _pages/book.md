@@ -1,7 +1,7 @@
 ---
 title: "Xianyang Zhang - Book"
 layout: default
-excerpt: "Draft book - Multiplicity, Selection, and Modern Statistical Inference."
+excerpt: "Book - Multiplicity, Selection, and Modern Statistical Inference."
 sitemap: false
 permalink: /book
 ---
@@ -11,14 +11,14 @@ permalink: /book
     <article class="media">
       <div class="media-content">
         <div class="content">
-          <span class="tag is-light">Draft, November 2026</span>
+          <span class="tag is-light">Version 1, December 2026</span>
           <h1 style="margin-top: 12px;">Multiplicity, Selection, and Modern Statistical Inference</h1>
           <p>
-            An in-progress draft. Topics include multiple testing, false discovery rates, e-values, knockoffs, conformal prediction, debiased inference, and selective inference.
+            Topics include multiple testing, false discovery rates, e-values, knockoffs, conformal prediction, debiased inference, and selective inference.
           </p>
           <p>
-            <a class="button is-link" href="/downloads/book/multiplicity-selection-modern-statistical-inference-draft-november-2026.pdf">
-              Download draft (PDF)
+            <a class="button is-link" href="/downloads/book/multiplicity-selection-modern-statistical-inference-version-1-december-2026.pdf">
+              Download (PDF)
             </a>
           </p>
         </div>
@@ -28,7 +28,7 @@ permalink: /book
     <article class="media">
       <div class="media-content">
         <div class="content">
-          <h3>Current draft contents (subject to change)</h3>
+          <h3>Contents</h3>
           <ul>
             <li>Preface</li>
             <li>Notation</li>
@@ -61,16 +61,16 @@ permalink: /book
       <div class="media-content">
         <div class="content">
           <p>
-            This is an early draft and likely contains errors, gaps, and rough sections. Comments, corrections, and suggestions are very welcome &mdash; please email <a href="mailto:zhangxiany@stat.tamu.edu">zhangxiany@stat.tamu.edu</a>.
+            Comments, corrections, and suggestions are very welcome &mdash; please email <a href="mailto:zhangxiany@stat.tamu.edu">zhangxiany@stat.tamu.edu</a>.
           </p>
           <p>
-            Not a final edition or publisher-ready manuscript. Bibliography and citation metadata may still need work.
+            The book will continue to be revised, and later versions will be posted here.
           </p>
           <p>
-            The draft grew out of notes for <a href="/teaching">STAT 689</a> and will be used for the course next semester.
+            The book grew out of notes for <a href="/teaching">STAT 689</a> and will be used for the course next semester.
           </p>
           <p style="color: #5e6673; font-size: 0.95rem;">
-            Suggested citation: Zhang, X. (2026). <em>Multiplicity, Selection, and Modern Statistical Inference</em>. Draft version, November 2026.
+            Suggested citation: Zhang, X. (2026). <em>Multiplicity, Selection, and Modern Statistical Inference</em>. Version 1, December 2026.
           </p>
         </div>
       </div>
