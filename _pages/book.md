@@ -3,7 +3,7 @@ title: "Xianyang Zhang - Book"
 layout: default
 excerpt: "Book - Multiplicity, Selection, and Modern Statistical Inference."
 sitemap: false
-permalink: /book
+permalink: /book/
 ---
 
 <div markdown="0" class="hero-body">
@@ -32,27 +32,32 @@ permalink: /book
           <ul>
             <li>Preface</li>
             <li>Notation</li>
-            <li>Introduction</li>
-            <li>Global testing</li>
-            <li>Simes and higher criticism</li>
-            <li>FWER, closure methods, and graphical procedures</li>
-            <li>FDR and the Benjamini-Hochberg procedure</li>
-            <li>FDR under dependence and empirical Bayes</li>
-            <li>Structured and hierarchical FDR</li>
-            <li>E-values and safe testing</li>
-            <li>Conditional randomization tests and knockoffs</li>
-            <li>Conformal prediction</li>
-            <li>Debiased Lasso</li>
-            <li>Selective inference</li>
-            <li>Prediction-powered and active statistical inference</li>
-            <li>Applications and research frontiers</li>
-            <li>Appendix: Further proofs for FDR procedures</li>
-            <li>Appendix: Advanced safe and sequential inference</li>
-            <li>Appendix: Advanced conformal theory</li>
-            <li>Appendix: Details for decorrelated-score inference</li>
-            <li>Appendix: Method-selection matrix</li>
-            <li>Appendix: Glossary</li>
           </ul>
+          <ol>
+            <li>Introduction: Multiplicity, Selection, and Modern Inference</li>
+            <li>Global Testing: Extremes, Aggregates, and Detection Boundaries</li>
+            <li>Simes, Goodness-of-Fit, and Higher Criticism</li>
+            <li>Familywise Error Rate, Closure, and Graphical Procedures</li>
+            <li>False Discovery Rate and the BH Principle</li>
+            <li>Dependence, Adaptive FDR, and Empirical Bayes</li>
+            <li>Structured and Hierarchical Multiple Testing</li>
+            <li>E-Values, Safe Testing, and Multiple Testing</li>
+            <li>Conditional Randomization and Knockoff Filters</li>
+            <li>Conformal Prediction and Conformal P-Values</li>
+            <li>Debiased Lasso and High-Dimensional Confidence Intervals</li>
+            <li>Selective Inference and False Coverage Rate</li>
+            <li>Prediction-Powered and Active Statistical Inference</li>
+            <li>Applications and Research Frontiers</li>
+          </ol>
+          <p style="margin-top: 1em; margin-bottom: 0;">Appendices</p>
+          <ol type="A" style="margin-top: 0.5em;">
+            <li>Further Proofs for FDR Procedures</li>
+            <li>Advanced Safe and Sequential Inference</li>
+            <li>Advanced Conformal Theory</li>
+            <li>Details for Decorrelated-Score Inference</li>
+            <li>Method-Selection Matrix</li>
+            <li>Glossary</li>
+          </ol>
         </div>
       </div>
     </article>
