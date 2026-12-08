@@ -28,12 +28,7 @@ permalink: /book/
     <article class="media">
       <div class="media-content">
         <div class="content">
-          <h3>Contents</h3>
-          <ul>
-            <li>Preface</li>
-            <li>Notation</li>
-          </ul>
-          <ol>
+          <ol style="margin-top: 0;">
             <li>Introduction: Multiplicity, Selection, and Modern Inference</li>
             <li>Global Testing: Extremes, Aggregates, and Detection Boundaries</li>
             <li>Simes, Goodness-of-Fit, and Higher Criticism</li>
